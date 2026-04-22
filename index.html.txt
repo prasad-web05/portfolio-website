@@ -1,0 +1,54 @@
+<html>
+<head>
+<style>
+body {
+    font-family: Arial;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+header {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+section {
+    background: white;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #333;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Devi Prasad</h1>
+    <p>Full Stack Developer (Learning)</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>I am a B.Com graduate and working as a Customer Service Associate since 2021. Currently learning Full Stack Development.</p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <p>HTML, CSS, JavaScript (Basics)</p>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>Phone: 7619687170</p>
+    <p>Email: deviprasad.0510@gmail.com</p>
+</section>
+
+</body>
+</html>
